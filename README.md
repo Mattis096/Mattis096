@@ -9,10 +9,10 @@
 <br>
 
 <a href="https://github.com/Mattis096">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 <a href="https://www.epita.fr/">
-  <img src="https://img.shields.io/badge/EPITA-0055A4?style=for-the-badge" alt="EPITA"/>
+  <img src="https://img.shields.io/badge/EPITA-0055A4?style=for-the-badge" alt="EPITA"/>
 </a>
 
 </div>
@@ -27,7 +27,7 @@ I enjoy working on projects that combine technical challenges with practical use
 
 - Developing personal software projects.
 - Exploring systems programming, networking, and Linux.
-- Building web applications with modern technologies.
+- Building modern web applications with React, Next.js, and Astro.
 - Learning by building, debugging, and improving real projects.
 
 ---
@@ -46,7 +46,7 @@ I enjoy working on projects that combine technical challenges with practical use
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,flutter,dotnet,androidstudio,sqlite&theme=dark" alt="HTML, CSS, React, Tailwind CSS, Flutter, .NET, Android Studio, SQLite"/>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,astro,tailwind,flutter,dotnet,androidstudio,sqlite&theme=dark" alt="HTML, CSS, React, Next.js, Astro, Tailwind CSS, Flutter, .NET, Android Studio, SQLite"/>
 
 </div>
 
@@ -73,7 +73,7 @@ I enjoy working on projects that combine technical challenges with practical use
 <div align="center">
 
 <a href="https://github.com/Mattis096">
-  <img src="https://img.shields.io/badge/GitHub-Mattis096-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-Mattis096-181717?style=for-the-badge&logo=github" alt="GitHub"/>
 </a>
 
 <br><br>
