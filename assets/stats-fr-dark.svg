@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 244" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" role="img" aria-label="1289 contributions sur un an, 65 jours actifs, 14 jours, plus longue série">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 244" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" role="img" aria-label="1293 contributions sur un an, 65 jours actifs, 14 jours, plus longue série">
 <rect width="900" height="244" rx="12" fill="#12100e"/>
-<text x="32" y="62" font-size="38" font-weight="700" fill="#f4eee1">1 289</text><text x="32" y="88" font-size="14" fill="#a89f90">contributions sur un an</text>
+<text x="32" y="62" font-size="38" font-weight="700" fill="#f4eee1">1 293</text><text x="32" y="88" font-size="14" fill="#a89f90">contributions sur un an</text>
 <text x="380" y="62" font-size="38" font-weight="700" fill="#f4eee1">65</text><text x="380" y="88" font-size="14" fill="#a89f90">jours actifs</text>
 <text x="620" y="62" font-size="38" font-weight="700" fill="#f4eee1">14</text><text x="620" y="88" font-size="14" fill="#a89f90">jours, plus longue série</text>
 <text x="32" y="132" font-size="14" fill="#a89f90">Langages, selon la taille du code, dépôts privés inclus</text>
-<clipPath id="r"><rect x="32" y="146" width="836" height="14" rx="7"/></clipPath><g clip-path="url(#r)"><rect x="32.0" y="146" width="261.8" height="14" fill="#e07a3f"/><rect x="293.8" y="146" width="171.0" height="14" fill="#3f7f8c"/><rect x="464.8" y="146" width="165.8" height="14" fill="#c9a227"/><rect x="630.6" y="146" width="88.6" height="14" fill="#7a5c99"/><rect x="719.3" y="146" width="65.4" height="14" fill="#5f8f4e"/><rect x="784.7" y="146" width="39.9" height="14" fill="#b8475a"/><rect x="824.6" y="146" width="43.4" height="14" fill="#8d8577"/></g>
-<circle cx="38" cy="187" r="6" fill="#e07a3f"/><text x="52" y="192" font-size="15" fill="#f4eee1">C# <tspan fill="#a89f90">31,3 %</tspan></text>
+<clipPath id="r"><rect x="32" y="146" width="836" height="14" rx="7"/></clipPath><g clip-path="url(#r)"><rect x="32.0" y="146" width="261.0" height="14" fill="#e07a3f"/><rect x="293.0" y="146" width="171.7" height="14" fill="#3f7f8c"/><rect x="464.8" y="146" width="165.3" height="14" fill="#c9a227"/><rect x="630.1" y="146" width="88.4" height="14" fill="#7a5c99"/><rect x="718.5" y="146" width="65.6" height="14" fill="#5f8f4e"/><rect x="784.1" y="146" width="40.1" height="14" fill="#b8475a"/><rect x="824.2" y="146" width="43.8" height="14" fill="#8d8577"/></g>
+<circle cx="38" cy="187" r="6" fill="#e07a3f"/><text x="52" y="192" font-size="15" fill="#f4eee1">C# <tspan fill="#a89f90">31,2 %</tspan></text>
 <circle cx="250" cy="187" r="6" fill="#3f7f8c"/><text x="264" y="192" font-size="15" fill="#f4eee1">TypeScript <tspan fill="#a89f90">20,5 %</tspan></text>
 <circle cx="462" cy="187" r="6" fill="#c9a227"/><text x="476" y="192" font-size="15" fill="#f4eee1">PHP <tspan fill="#a89f90">19,8 %</tspan></text>
 <circle cx="674" cy="187" r="6" fill="#7a5c99"/><text x="688" y="192" font-size="15" fill="#f4eee1">Python <tspan fill="#a89f90">10,6 %</tspan></text>
