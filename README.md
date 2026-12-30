@@ -1,83 +1,76 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-en-dark.svg">
+  <img src="assets/banner-en-light.svg" width="100%" alt="Mattis Rischard, Full-stack developer">
+</picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,100:2563eb&text=Mattis%20Rischard&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Software%20Developer&descAlignY=60&animation=fadeIn&section=header" width="100%" alt="Mattis Rischard — Computer Science Student"/>
+<p align="center">
+  <a href="https://mattis-rischard.vercel.app/en"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/mattis-rischard-067022347"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="README.fr.md">Lire en français</a>
+</p>
 
-### Computer Science Student @ EPITA
+I'm a full-stack developer, engineering student at **EPITA** and apprentice web developer at **FFVélo**, the French Cycling Touring Federation. At work I mostly write PHP and Symfony. On my own time I build web apps, games and, lately, a chess engine.
 
-*Building projects, exploring systems, and learning by doing.*
+## Featured projects
 
-<br>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/Mattis096">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://www.epita.fr/">
-  <img src="https://img.shields.io/badge/EPITA-0055A4?style=for-the-badge" alt="EPITA"/>
-</a>
+<a href="https://github.com/Mattis096/chess-coach"><img src="assets/chess-coach.gif" width="100%" alt="chess-coach: hints, blunders and game review"></a>
 
-</div>
+### [chess-coach](https://github.com/Mattis096/chess-coach)
 
----
+A chess engine written from scratch in Rust, compiled to WebAssembly and packaged as a Chrome extension. It gives gradual hints, explains blunders and reviews games played **against the computer** on chess.com. It stays off in games against people.
 
-## About Me
+Its neural network was trained on 151 million positions the engine played against itself, and changes to its playing strength are tested over hundreds of games before they are kept.
 
-I'm a computer science student at **EPITA**, interested in software development, systems programming, and building useful applications.
+`Rust` `WebAssembly` `JavaScript`
 
-I enjoy working on projects that combine technical challenges with practical use cases, from low-level programming in C to web development and application design.
+[Source code](https://github.com/Mattis096/chess-coach)
 
-- Developing personal software projects.
-- Exploring systems programming, networking, and Linux.
-- Building modern web applications with React, Next.js, and Astro.
-- Learning by building, debugging, and improving real projects.
+</td>
+<td width="50%" valign="top">
 
----
+<a href="https://mattis-rischard.vercel.app/en"><img src="assets/portfolio.gif" width="100%" alt="3D portfolio: intro, office and projects"></a>
 
-## Tech Stack & Skills
+### [Portfolio 3D](https://mattis-rischard.vercel.app/en)
 
-### Programming Languages
+My portfolio is a small 3D office you can walk the camera around. Each part of the room opens a section: projects, experience, skills, contact.
 
-<div align="center">
+Available in English and French.
 
-<img src="https://skillicons.dev/icons?i=c,python,cs,java,kotlin,ocaml,php,js,bash&theme=dark" alt="C, Python, C#, Java, Kotlin, OCaml, PHP, JavaScript, Bash"/>
+`TypeScript` `Next.js` `Three.js`
 
-</div>
+[Visit the portfolio](https://mattis-rischard.vercel.app/en)
 
-### Frameworks & Development
+</td>
+</tr>
+</table>
 
-<div align="center">
+## Homelab
 
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,astro,tailwind,flutter,dotnet,androidstudio,sqlite&theme=dark" alt="HTML, CSS, React, Next.js, Astro, Tailwind CSS, Flutter, .NET, Android Studio, SQLite"/>
+I run my own server at home: a Lenovo ThinkCentre M720q on Debian, with its services in Docker. It hosts my photos (Immich), my videos (Jellyfin) and the back end of some of my projects. Remote access goes through Tailscale, Uptime Kuma watches the services, and backups run every day.
 
-</div>
+## Tools I use
 
-### Tools & Technologies
+| | |
+|---|---|
+| **Web** | <img src="https://skillicons.dev/icons?i=ts,react,nextjs,vite,php,symfony&theme=dark" height="40" alt="TypeScript, React, Next.js, Vite, PHP, Symfony"> |
+| **Mobile and games** | <img src="https://skillicons.dev/icons?i=kotlin,cs,unity&theme=dark" height="40" alt="Kotlin, C#, Unity"> |
+| **Systems** | <img src="https://skillicons.dev/icons?i=rust,wasm,c&theme=dark" height="40" alt="Rust, WebAssembly, C"> |
+| **Infrastructure** | <img src="https://skillicons.dev/icons?i=docker,debian,supabase,vercel&theme=dark" height="40" alt="Docker, Debian, Supabase, Vercel"> |
 
-<div align="center">
+## On GitHub
 
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,vim,emacs,rider,godot,latex,unity,arduino,blender,docker&theme=dark" alt="Git, GitHub, GitLab, VS Code, Vim, Emacs, Rider, Godot, LaTeX, Unity, Arduino, Blender, Docker"/>
-
-</div>
-
-### Operating Systems
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,nix,apple&theme=dark" alt="Windows, Linux, Ubuntu, NixOS, macOS"/>
-
-</div>
-
----
-
-## Let's Connect
-
-<div align="center">
-
-<a href="https://github.com/Mattis096">
-  <img src="https://img.shields.io/badge/GitHub-Mattis096-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-en-dark.svg">
+  <img src="assets/stats-en-light.svg" width="100%" alt="GitHub statistics">
+</picture>
 
 <br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0f172a,100:2563eb&section=footer" width="100%" alt="Footer"/>
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+  <img src="assets/snake-light.svg" width="100%" alt="Contribution calendar eaten by a snake">
+</picture>

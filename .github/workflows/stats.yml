@@ -1,0 +1,38 @@
+name: Update profile stats
+
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: stats
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      HAS_TOKEN: ${{ secrets.STATS_TOKEN != '' }}
+    steps:
+      - name: Token missing
+        if: env.HAS_TOKEN != 'true'
+        run: echo "::notice::Add a STATS_TOKEN secret to refresh the stats."
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        if: env.HAS_TOKEN == 'true'
+      - name: Generate the images
+        if: env.HAS_TOKEN == 'true'
+        env:
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
+        run: node scripts/stats.mjs
+      - name: Commit if something changed
+        if: env.HAS_TOKEN == 'true'
+        run: |
+          git add assets
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update profile stats'
+          git push
